@@ -65,6 +65,27 @@
 
     <div class="plan-card">
       <div class="plan-body">
+        <div class="plan-badge">YH</div>
+        <div class="plan-name">游惠宝</div>
+        <div class="plan-sub mono">微信小程序购买 · 两款独立卡</div>
+        <div class="feature-pill">🤖 畅联卡港新双IP自动分流，可直连海外AI网站</div>
+        <ul class="plan-list">
+          <li>同一平台下两款<b>互相独立</b>的卡，购买渠道和邀请码相同，但覆盖和计费方式完全不同，按需求二选一</li>
+          <li><b>国际畅联长效卡</b>：港/新双IP自动分流，Google、YouTube 及AI网站可直连；覆盖16地，订套餐计费，有效期自动续至720天。⚠️ <b>不支持香港本地上网</b></li>
+          <li><b>国际漫游长效卡</b>：覆盖23地<b>含香港</b>，余额按量扣费约HK$10/GB，出口为香港IP，产生流量自动续期1年</li>
+          <li>两款都可加配 +852 香港号码，36港币/年，顺便解决保号需求</li>
+          <li>⚠️ 购买与管理全在微信小程序内，没有网页版</li>
+        </ul>
+      </div>
+      <div class="plan-links" style="padding-top:16px;border-top:1px solid var(--line);margin-top:auto;">
+        <a href="#tab-switcher" onclick="switchTabByLink('youhuibao')">查看价目表 →</a>
+        <a href="http://ad.zamae.cn/l/cPKLdK9hJf2iMcbd?path=&amp;query=agentCode%3DPP_Jaylenng" target="_blank" rel="noopener">填优惠码 jaylenngx 购买 →</a>
+      </div>
+      <p class="price-note">* 价格以官方实时页面为准</p>
+    </div>
+
+    <div class="plan-card">
+      <div class="plan-body">
         <div class="plan-badge">St</div>
         <div class="plan-name">Stellar eSIM</div>
         <div class="plan-sub mono">档位最全 · 欧元计价</div>
@@ -182,6 +203,7 @@
 
   <div class="brand-tabs" id="tab-switcher">
     <button class="brand-tab active" data-tab="sgesim" onclick="switchTab('sgesim',this)">新加坡漫游</button>
+    <button class="brand-tab" data-tab="youhuibao" onclick="switchTab('youhuibao',this)">游惠宝</button>
     <button class="brand-tab" data-tab="stellar" onclick="switchTab('stellar',this)">Stellar</button>
     <button class="brand-tab" data-tab="esimcc" onclick="switchTab('esimcc',this)">esim.cc</button>
     <button class="brand-tab" data-tab="bnesim" onclick="switchTab('bnesim',this)">BNESIM</button>
@@ -206,6 +228,51 @@
       </table>
     </div>
     <p class="disclaimer">✅ 无需在新加坡本地激活，扫描凭证二维码写卡即可 · 支持热点分享（实测）· 支持支付宝/微信支付 · 可在设备间转移（先删除原设备eSIM，等几分钟后用新机扫原二维码）。⚠️ 购买后需用<b>外国护照</b>完成KYC实名（扫SIM序列号+护照拍照+自拍+填地址），填写资料须与护照一致；实名页面响应较慢，每步等3–5秒，审核通过前不要关闭浏览器。⚠️ <b>不支持续费</b>，流量用完需重新实名购买新卡；到期未用完的流量清零。国行手机若不支持境外eSIM，需配合<a href="esim-card.html" style="color:var(--teal);font-weight:700;">eSIM实体卡</a>使用。* 价格、有效期与可用国家以购买页实时信息为准。</p>
+  </div>
+
+  <!-- ============================================================
+       游惠宝 国际畅联长效卡 详细价目表（默认隐藏）
+       ============================================================ -->
+  <div class="tab-panel" id="panel-youhuibao" style="display:none;">
+    <p class="pick-note" style="margin-bottom:16px;">游惠宝旗下有<b>两款互相独立</b>的卡——「国际畅联长效卡」和「国际漫游长效卡」。两者不是新旧版替代关系，而是并行销售的两个产品，只是购买渠道和邀请码相同。<b>最关键的区别：畅联卡不支持香港本地上网，漫游卡支持。</b>先看下表二选一，再往下看畅联卡的套餐价目。</p>
+    <div class="compare-wrap">
+      <table class="compare">
+        <thead><tr><th>对比项</th><th>国际畅联长效卡</th><th>国际漫游长效卡</th></tr></thead>
+        <tbody>
+          <tr><th>大陆上网</th><td class="cell-good">✅ 支持</td><td class="cell-good">✅ 支持</td></tr>
+          <tr><th>香港上网</th><td>❌ 不支持</td><td class="cell-good">✅ 支持</td></tr>
+          <tr><th>覆盖范围</th><td>16个国家及地区（中澳 / 亚太 / 北美）</td><td class="cell-good">23个国家及地区，含中港澳</td></tr>
+          <tr><th>流量计费</th><td>仅支持订购套餐，不能用余额按量扣</td><td class="cell-good">余额按量扣费，约HK$10/GB，也可订套餐</td></tr>
+          <tr><th>出口IP</th><td class="cell-good">香港 + 新加坡双IP，自动分流</td><td>香港IP</td></tr>
+          <tr><th>AI网站</th><td class="cell-good">官方标注可访问海外AI网站</td><td>官方标注可访问海外网站</td></tr>
+          <tr><th>卡有效期</th><td class="cell-good">订购套餐自动延期至2年（720天），可叠加</td><td>产生流量自动延期至1年</td></tr>
+          <tr><th>+852 香港号码</th><td>可加配，36港币/年</td><td>可加配，36港币/年</td></tr>
+          <tr><th>开卡门槛</th><td>最低HK$20</td><td>实体卡最低HK$20包邮，eSIM最低HK$50</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="pick-note" style="margin:20px 0 16px;">以下为<b>国际畅联长效卡</b>的套餐价目，按覆盖范围分三档：只跑中澳最便宜，加亚太11地略贵，再加北美共16地最贵。每订购一个套餐，卡的有效期自动延长至720天，可无限叠加。</p>
+    <p class="ip-note">🤖 畅联卡在大陆漫游时分配香港/新加坡双IP并自动分流，Google、YouTube 及主流AI网站可直连。此为作者实测体验，非运营商固定承诺，实际以你拿到的线路为准。</p>
+    <div class="compare-wrap">
+      <table class="compare">
+        <thead><tr><th>覆盖范围</th><th>套餐</th><th>流量</th><th>时长</th><th>价格</th></tr></thead>
+        <tbody>
+          <tr><th rowspan="4">中澳通用</th><td>中澳10GB月套餐</td><td>10GB</td><td>30日</td><td class="cell-good mono">HK$58.00</td></tr>
+          <tr><td>中澳20GB月套餐</td><td>20GB</td><td>30日</td><td class="mono">HK$98.00</td></tr>
+          <tr><td>中澳50GB季套餐</td><td>50GB</td><td>90日</td><td class="mono">HK$278.00</td></tr>
+          <tr><td>中澳100GB年套餐</td><td class="cell-good">100GB</td><td>365日</td><td class="mono">HK$588.00</td></tr>
+          <tr><th rowspan="4">中澳 + 亚太11地</th><td>中澳+亚太10GB月套餐</td><td>10GB</td><td>30日</td><td class="mono">HK$68.00</td></tr>
+          <tr><td>中澳+亚太20GB月套餐</td><td>20GB</td><td>30日</td><td class="mono">HK$118.00</td></tr>
+          <tr><td>中澳+亚太50GB季套餐</td><td>50GB</td><td>90日</td><td class="mono">HK$298.00</td></tr>
+          <tr><td>中澳+亚太100GB年套餐</td><td class="cell-good">100GB</td><td>365日</td><td class="mono">HK$598.00</td></tr>
+          <tr><th rowspan="4">中澳 + 亚太 + 北美16地</th><td>中澳+亚太+北美10GB月套餐</td><td>10GB</td><td>30日</td><td class="mono">HK$128.00</td></tr>
+          <tr><td>中澳+亚太+北美20GB月套餐</td><td>20GB</td><td>30日</td><td class="mono">HK$228.00</td></tr>
+          <tr><td>中澳+亚太+北美50GB季套餐</td><td>50GB</td><td>90日</td><td class="mono">HK$498.00</td></tr>
+          <tr><td>中澳+亚太+北美100GB年套餐</td><td class="cell-good">100GB</td><td>365日</td><td class="mono">HK$898.00</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="disclaimer">覆盖国家及地区（官方标注共16个）：大中华 — 中国大陆、中国澳门；亚洲 — 日本、韩国、新加坡、马来西亚、泰国、越南、印度尼西亚、菲律宾、柬埔寨；北美 — 美国、加拿大、墨西哥。✅ 零月租零行政费，最低20港币起购；下单时填优惠码 <button class="inline-copy" onclick="copyInline('jaylenngx',this)">jaylenngx</button>，非优惠期间也可减3港币。支持 eSIM，手机原生支持或用<a href="esim-card.html" style="color:var(--teal);font-weight:700;">第三方eSIM实体卡</a>写入都可以。⚠️ 畅联卡只支持订购流量套餐，不能用余额按量扣流量，且不覆盖香港本地上网；需要香港上网或按量计费的话，在小程序里选「国际漫游长效卡」。⚠️ 仅在大陆漫游上网无需实名；要加配 +852 香港号码则需实名（护照或港澳通行证），该号码只能在微信小程序内收短信，详见<a href="keepnumber.html" style="color:var(--teal);font-weight:700;">境外电话保号</a>页。⚠️ 购买链接打不开的话，可在微信里搜「游惠宝」小程序，或复制 <button class="inline-copy" onclick="copyInline('#小程序://游惠宝/EBRFEWY56rWUoxt',this)">小程序码</button> 后在微信或QQ里打开。* 所有套餐价格与时长以小程序实时页面为准。</p>
   </div>
 
   <!-- ============================================================
@@ -359,16 +426,16 @@
   <div class="tab-panel" id="panel-summary" style="display:none;">
     <div class="compare-wrap">
       <table class="compare">
-        <thead><tr><th>维度</th><th>新加坡漫游</th><th>Stellar</th><th>esim.cc</th><th>BNESIM</th><th>RedteaGO</th><th>Superalink</th></tr></thead>
+        <thead><tr><th>维度</th><th>新加坡漫游</th><th>游惠宝</th><th>Stellar</th><th>esim.cc</th><th>BNESIM</th><th>RedteaGO</th><th>Superalink</th></tr></thead>
         <tbody>
-          <tr><th>最低门槛</th><td>CN29：15GB/30天，¥29</td><td>3GB/30天(香港IP)，约¥4</td><td>1GB/30天，9折后约¥10</td><td>限期1GB/30天，8折后约¥16</td><td>500MB/7天，约¥7</td><td class="cell-good">1GB/天×1天，8折后¥12</td></tr>
-          <tr><th>套餐结构</th><td>仅两档：15GB/30天、最高95GB</td><td>17档流量+期限组合，同档常分香港/新加坡IP两个价位</td><td>日票2GB/天 + 1–100GB定额</td><td>30天限期 + 永不过期两类</td><td>按天无限流量(2档) + 定额套餐(HK+SG IP / SG IP两种出口)</td><td>1/2/5GB三档日流量，1–30天任意组合，共18档</td></tr>
-          <tr><th>短期大流量</th><td class="cell-good">CN136：最高95GB，¥136</td><td>20GB/30天(香港IP)，约¥41起</td><td>7天共14GB高速，9折后约¥86</td><td>50GB/30天，8折后约¥124</td><td>10GB/60天(HK+SG IP)，约¥42起</td><td>5GB/天×10天(50GB)，8折后¥199.20</td></tr>
-          <tr><th>长期/防失联</th><td>最长30天(CN29)，不适合长期保底</td><td>50GB/180天最长档，约¥133起</td><td class="cell-good">100GB/365天，9折后约¥305</td><td class="cell-good">50GB永不过期，8折后约¥156</td><td class="cell-good">100GB/365天(HK+SG IP)，约¥359起</td><td>最长30天，不适合长期保底</td></tr>
-          <tr><th>超量规则</th><td>用完即止，不支持续费或加购，需重新购卡</td><td>定额按总量扣除，用完为止，不支持超量</td><td>日票每天2GB后降至128kbps</td><td>定额按总量扣除，另有不限量档</td><td>定额按总量扣除；另有按天无限流量档可选</td><td>每日额度用完后降速</td></tr>
-          <tr><th>激活/有效期</th><td>扫码即写卡，无需在新加坡本地激活；到期未用完清零</td><td>有效期7天–180天不等，按下单档位固定</td><td>购买后90天内激活，最长365天</td><td>可选30天或永不过期</td><td>有效期自首次连接开始计时，部分套餐安装即激活</td><td>购买后180天内激活</td></tr>
-          <tr><th>网络与热点</th><td>新加坡运营商漫游线路，支持热点（实测）</td><td>支持热点分享，套餐期内附赠Stellar VPN</td><td class="cell-good">中国移动4/5G，支持热点</td><td>官方页面未标明热点限制</td><td>官网未标明具体网络代际信息</td><td>CMCC 3/4/5G，支持热点共享</td></tr>
-          <tr><th>购买限制</th><td class="cell-good">支持支付宝/微信；但需外国护照完成KYC实名</td><td class="cell-good">支持外币卡及paypal支付</td><td class="cell-good">官网未见大陆居民限制</td><td class="cell-good">官网未见大陆居民限制</td><td class="cell-good">不支持大陆支付方式</td><td>官网提示不支持大陆本地支付方式，套餐在大陆仍可用</td></tr>
+          <tr><th>最低门槛</th><td>CN29：15GB/30天，¥29</td><td>开卡最低HK$20；流量套餐起步为中澳10GB/30日 HK$58</td><td>3GB/30天(香港IP)，约¥4</td><td>1GB/30天，9折后约¥10</td><td>限期1GB/30天，8折后约¥16</td><td>500MB/7天，约¥7</td><td class="cell-good">1GB/天×1天，8折后¥12</td></tr>
+          <tr><th>套餐结构</th><td>仅两档：15GB/30天、最高95GB</td><td>三档覆盖范围（中澳 / +亚太11地 / +北美共16地）× 月/季/年，共12档</td><td>17档流量+期限组合，同档常分香港/新加坡IP两个价位</td><td>日票2GB/天 + 1–100GB定额</td><td>30天限期 + 永不过期两类</td><td>按天无限流量(2档) + 定额套餐(HK+SG IP / SG IP两种出口)</td><td>1/2/5GB三档日流量，1–30天任意组合，共18档</td></tr>
+          <tr><th>短期大流量</th><td class="cell-good">CN136：最高95GB，¥136</td><td>中澳50GB/90日 HK$278；16地50GB/90日 HK$498</td><td>20GB/30天(香港IP)，约¥41起</td><td>7天共14GB高速，9折后约¥86</td><td>50GB/30天，8折后约¥124</td><td>10GB/60天(HK+SG IP)，约¥42起</td><td>5GB/天×10天(50GB)，8折后¥199.20</td></tr>
+          <tr><th>长期/防失联</th><td>最长30天(CN29)，不适合长期保底</td><td class="cell-good">中澳100GB/365日 HK$588；每订一个套餐有效期自动续至720天</td><td>50GB/180天最长档，约¥133起</td><td class="cell-good">100GB/365天，9折后约¥305</td><td class="cell-good">50GB永不过期，8折后约¥156</td><td class="cell-good">100GB/365天(HK+SG IP)，约¥359起</td><td>最长30天，不适合长期保底</td></tr>
+          <tr><th>超量规则</th><td>用完即止，不支持续费或加购，需重新购卡</td><td>畅联卡按套餐总量扣除，用完需另订套餐，不支持余额按量扣费；同平台的漫游卡则可按量扣费</td><td>定额按总量扣除，用完为止，不支持超量</td><td>日票每天2GB后降至128kbps</td><td>定额按总量扣除，另有不限量档</td><td>定额按总量扣除；另有按天无限流量档可选</td><td>每日额度用完后降速</td></tr>
+          <tr><th>激活/有效期</th><td>扫码即写卡，无需在新加坡本地激活；到期未用完清零</td><td class="cell-good">订购套餐即生效，有效期自动续至720天，可无限叠加</td><td>有效期7天–180天不等，按下单档位固定</td><td>购买后90天内激活，最长365天</td><td>可选30天或永不过期</td><td>有效期自首次连接开始计时，部分套餐安装即激活</td><td>购买后180天内激活</td></tr>
+          <tr><th>网络与热点</th><td>新加坡运营商漫游线路，支持热点（实测）</td><td>香港和记电讯，港/新双IP自动分流；官网未标明热点限制</td><td>支持热点分享，套餐期内附赠Stellar VPN</td><td class="cell-good">中国移动4/5G，支持热点</td><td>官方页面未标明热点限制</td><td>官网未标明具体网络代际信息</td><td>CMCC 3/4/5G，支持热点共享</td></tr>
+          <tr><th>购买限制</th><td class="cell-good">支持支付宝/微信；但需外国护照完成KYC实名</td><td class="cell-good">微信小程序内购买，支持微信支付；仅漫游上网无需实名</td><td class="cell-good">支持外币卡及paypal支付</td><td class="cell-good">官网未见大陆居民限制</td><td class="cell-good">官网未见大陆居民限制</td><td>不支持大陆支付方式</td><td>官网提示不支持大陆本地支付方式，套餐在大陆仍可用</td></tr>
         </tbody>
       </table>
     </div>
@@ -389,6 +456,12 @@
 </footer>
 
 <script>
+function copyInline(code, btn){
+  navigator.clipboard.writeText(code).then(function(){
+    btn.classList.add('copied');
+    setTimeout(function(){ btn.classList.remove('copied'); }, 1200);
+  });
+}
 function copyCode(id, btn){
   var text = document.getElementById(id).innerText;
   navigator.clipboard.writeText(text).then(function(){
