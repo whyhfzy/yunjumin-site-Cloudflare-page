@@ -39,7 +39,7 @@
 <div class="wrap">
   <div class="pick-label">Product Lineup</div>
   <div class="pick-title">几款主流产品怎么选</div>
-  <p class="pick-note">先看结论：国行iPhone用户优先考虑XeSIM或ESTK；喜欢折腾、想要开源工具链的选9eSIM；预算有限先试水可以看XeSIM入门款。</p>
+  <p class="pick-note">先看结论：国行iPhone用户优先考虑XeSIM或ESTK；喜欢折腾、想要开源工具链的选9eSIM；预算有限先试水可以看XeSIM入门款；完全不想折腾、希望插卡后用微信扫码就能写入的，看BeeSIM。</p>
 
   <div class="plan-grid">
 
@@ -111,8 +111,30 @@
       <p class="price-note">* 价格以官方实时页面为准</p>
     </div>
 
-   
-
+    <div class="plan-card">
+      <div class="plan-body">
+        <div class="plan-badge">Bee</div>
+        <div class="plan-name">BeeSIM</div>
+        <div class="plan-sub mono">内置蓝牙 · 微信小程序写卡</div>
+        <div class="feature-pill">📶 免读卡器，插卡连蓝牙扫码即写入</div>
+        <ul class="plan-list">
+          <li>卡内置蓝牙芯片，手机一键连接即可管理多张eSIM，不需要任何读卡器</li>
+          <li>用微信小程序就能写卡和切换套餐，也可以下载官方App，流程基本一致</li>
+          <li>可查询、发送和删除eSIM通知，并查看卡内剩余可用容量</li>
+          <li>苹果、安卓、鸿蒙均可写入（作者实测iPhone与鸿蒙荣耀都成功）</li>
+          <li>支持支付宝付款，国内发货约2–3天到卡</li>
+        </ul>
+      </div>
+      <div class="plan-coupon">
+        <div><div class="label">推荐码</div><div class="code mono" id="c-beesim">59DXDK5J</div></div>
+        <button class="copy-btn" onclick="copyCode('c-beesim',this)">复制</button>
+      </div>
+      <div class="plan-links">
+        <a href="#detail-table">看参数 →</a>
+        <a href="https://shop.beeesim.com/register?ref=59DXDK5J" target="_blank" rel="noopener">减免3美金注册 →</a>
+      </div>
+      <p class="price-note">* 推荐码减免3美金长期有效；用推荐链接购买平台的eSIM套餐可享九折。价格以官方实时页面为准</p>
+    </div>
 
   </div>
 
@@ -120,16 +142,16 @@
 
   <div id="detail-table" class="compare-wrap">
     <table class="compare">
-      <thead><tr><th>参数</th><th>ESTK</th><th>9eSIM</th><th>XeSIM</th></tr></thead>
+      <thead><tr><th>参数</th><th>ESTK</th><th>9eSIM</th><th>XeSIM</th><th>BeeSIM</th></tr></thead>
       <tbody>
-        <tr><th>型号</th><td>C / Plus+ / Max</td><td>V0 / V0 Max / V3</td><td>X1 / X2 / X2 Pro</td></tr>
-        <tr><th>参考价</th><td>约¥61–173</td><td>约¥102–163</td><td>约¥102–245</td></tr>
-        <tr><th>存储容量</th><td>512KiB–1600KiB</td><td>480KB–1.5MB</td><td>—</td></tr>
-        <tr><th>Profile上限</th><td class="cell-good">最高60（Max）</td><td>15 / 30 / 50</td><td>15 / 30</td></tr>
-        <tr><th>下载次数</th><td>不限</td><td>不限</td><td>X1限5次，X2起不限</td><td>—</td></tr>
-        <tr><th>切换方式</th><td>STK / 开源LPA / 读卡器</td><td>STK / Android App</td><td>STK / 官方App</td></tr>
-        <tr><th>iPhone友好度</th><td class="cell-good">高（STK直切+iOS直接下载）</td><td>中（管理需读卡器或STK）</td><td class="cell-good">X2 Pro高（免安卓）</td></tr>
-        <tr><th>特色</th><td>5G SA · SoftSIM</td><td>V0 Max/V3送1GB流量</td><td>X2 Pro含SeedLink</td></tr>
+        <tr><th>型号</th><td>C / Plus+ / Max</td><td>V0 / V0 Max / V3</td><td>X1 / X2 / X2 Pro</td><td>官网未标明</td></tr>
+        <tr><th>参考价</th><td>约¥61–173</td><td>约¥102–163</td><td>约¥102–245</td><td>以官网为准（推荐码减$3）</td></tr>
+        <tr><th>存储容量</th><td>512KiB–1600KiB</td><td>480KB–1.5MB</td><td>—</td><td>官网未标明</td></tr>
+        <tr><th>Profile上限</th><td class="cell-good">最高60（Max）</td><td>15 / 30 / 50</td><td>15 / 30</td><td>官网未标明，支持管理多张</td></tr>
+        <tr><th>下载次数</th><td>不限</td><td>不限</td><td>X1限5次，X2起不限</td><td>官网未标明</td></tr>
+        <tr><th>切换方式</th><td>STK / 开源LPA / 读卡器</td><td>STK / Android App</td><td>STK / 官方App</td><td class="cell-good">蓝牙 + 微信小程序 / 官方App</td></tr>
+        <tr><th>iPhone友好度</th><td class="cell-good">高（STK直切+iOS直接下载）</td><td>中（管理需读卡器或STK）</td><td class="cell-good">X2 Pro高（免安卓）</td><td class="cell-good">高（免读卡器，微信扫码即写入）</td></tr>
+        <tr><th>特色</th><td>5G SA · SoftSIM</td><td>V0 Max/V3送1GB流量</td><td>X2 Pro含SeedLink</td><td>内置蓝牙芯片 · 支付宝付款</td></tr>
       </tbody>
     </table>
   </div>
