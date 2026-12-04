@@ -39,11 +39,31 @@
 <div class="wrap">
   <div class="pick-label">Long-term Picks</div>
   <div class="pick-title">长期使用与优惠码推荐</div>
-  <p class="pick-note">需要长期在大陆使用、访问ChatGPT/Claude等境外服务，或准备一张永不过期的备用流量，重点看下面五种方案。</p>
+  <p class="pick-note">需要长期在大陆使用、访问ChatGPT/Claude等境外服务，或准备一张永不过期的备用流量，重点看下面六种方案。</p>
 
   <div class="plan-grid">
 
     <div class="plan-card featured">
+      <div class="plan-body">
+        <div class="plan-badge">SG</div>
+        <div class="plan-name">新加坡漫游 eSIM</div>
+        <div class="plan-sub mono">支付宝/微信可付 · 无需Singpass</div>
+        <div class="feature-pill">🇸🇬 新加坡线路，实测AI与社媒可用</div>
+        <ul class="plan-list">
+          <li>15GB/30天仅¥29，亚太多国通用（含中国大陆）</li>
+          <li>支持支付宝、微信支付，国内付款无门槛</li>
+          <li>无需在新加坡本地激活，扫码写卡即用，支持热点分享</li>
+          <li>⚠️ 需用外国护照完成KYC实名；不支持续费，流量用完要重新购卡</li>
+        </ul>
+      </div>
+      <div class="plan-links" style="padding-top:16px;border-top:1px solid var(--line);margin-top:auto;">
+        <a href="#tab-switcher" onclick="switchTabByLink('sgesim')">查看价目表 →</a>
+        <a href="https://asimple.link/sg-cnesim" target="_blank" rel="noopener">查看并购买套餐 →</a>
+      </div>
+      <p class="price-note">* 该平台价格波动较大，务必以官方实时页面显示的价格为准</p>
+    </div>
+
+    <div class="plan-card">
       <div class="plan-body">
         <div class="plan-badge">St</div>
         <div class="plan-name">Stellar eSIM</div>
@@ -161,7 +181,8 @@
   <p class="disclaimer">* 优惠码、活动价、网络出口与AI服务可用性可能调整，速度与分流描述来自实际使用体验，不代表运营商固定承诺，请以下单页和实际分配线路为准。⚠️ Superalink官网提示该产品不供中国大陆居民购买及使用，办理前请自行核实。</p>
 
   <div class="brand-tabs" id="tab-switcher">
-    <button class="brand-tab active" data-tab="stellar" onclick="switchTab('stellar',this)">Stellar</button>
+    <button class="brand-tab active" data-tab="sgesim" onclick="switchTab('sgesim',this)">新加坡漫游</button>
+    <button class="brand-tab" data-tab="stellar" onclick="switchTab('stellar',this)">Stellar</button>
     <button class="brand-tab" data-tab="esimcc" onclick="switchTab('esimcc',this)">esim.cc</button>
     <button class="brand-tab" data-tab="bnesim" onclick="switchTab('bnesim',this)">BNESIM</button>
     <button class="brand-tab" data-tab="redteago" onclick="switchTab('redteago',this)">RedteaGO</button>
@@ -170,9 +191,27 @@
   </div>
 
   <!-- ============================================================
-       Stellar eSIM 详细价目表（默认显示）—— 17档
+       新加坡漫游 eSIM 详细价目表（默认显示）
        ============================================================ -->
-  <div class="tab-panel" id="panel-stellar">
+  <div class="tab-panel" id="panel-sgesim">
+    <p class="pick-note" style="margin-bottom:16px;">走新加坡运营商漫游线路的eSIM，亚太多国通用（含中国大陆）。无需Singpass，大陆身份即可购买，支持支付宝与微信支付，是这几家里国内付款门槛最低的一个。⚠️ 该平台价格波动较大，下方价格仅为采集时的参考值，下单前请以官方实时页面为准。</p>
+    <p class="ip-note">🇸🇬 走新加坡漫游线路，实测ChatGPT/Claude等AI服务与主流社媒可正常访问。此为个人实测体验，非运营商承诺，实际以你拿到的线路为准。</p>
+    <div class="compare-wrap">
+      <table class="compare">
+        <thead><tr><th>套餐</th><th>流量</th><th>有效期</th><th>价格</th><th>备注</th></tr></thead>
+        <tbody>
+          <tr><th>CN29</th><td class="cell-good">15GB</td><td>30天</td><td class="cell-good">¥29</td><td>约合34港币，日常够用的主力档</td></tr>
+          <tr><th>CN136</th><td>最高95GB</td><td>以购买页为准</td><td>¥136</td><td>大流量档，页面未明确标注有效期</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="disclaimer">✅ 无需在新加坡本地激活，扫描凭证二维码写卡即可 · 支持热点分享（实测）· 支持支付宝/微信支付 · 可在设备间转移（先删除原设备eSIM，等几分钟后用新机扫原二维码）。⚠️ 购买后需用<b>外国护照</b>完成KYC实名（扫SIM序列号+护照拍照+自拍+填地址），填写资料须与护照一致；实名页面响应较慢，每步等3–5秒，审核通过前不要关闭浏览器。⚠️ <b>不支持续费</b>，流量用完需重新实名购买新卡；到期未用完的流量清零。国行手机若不支持境外eSIM，需配合<a href="esim-card.html" style="color:var(--teal);font-weight:700;">eSIM实体卡</a>使用。* 价格、有效期与可用国家以购买页实时信息为准。</p>
+  </div>
+
+  <!-- ============================================================
+       Stellar eSIM 详细价目表（默认隐藏）—— 17档
+       ============================================================ -->
+  <div class="tab-panel" id="panel-stellar" style="display:none;">
     <p class="pick-note" style="margin-bottom:16px;">官网以欧元结算，档位是四家里最全的，从100MB到50GB共17档，同一档位常有"香港IP"和"新加坡IP"两个价位。人民币价格按约¥7.8/€换算仅供参考，实际以官网结算页显示金额为准。</p>
     <p class="ip-note">🌐 想用ChatGPT/Claude等AI网站，下单时认准 <b>新加坡IP</b> 档位——香港IP价格更便宜，但部分AI网站无法访问。所有套餐均附赠Stellar VPN，覆盖套餐整个有效期。</p>
     <div class="compare-wrap">
@@ -315,25 +354,25 @@
   </div>
 
   <!-- ============================================================
-       五家横向对比汇总表（默认隐藏）
+       六家横向对比汇总表（默认隐藏）
        ============================================================ -->
   <div class="tab-panel" id="panel-summary" style="display:none;">
     <div class="compare-wrap">
       <table class="compare">
-        <thead><tr><th>维度</th><th>Stellar</th><th>esim.cc</th><th>BNESIM</th><th>RedteaGO</th><th>Superalink</th></tr></thead>
+        <thead><tr><th>维度</th><th>新加坡漫游</th><th>Stellar</th><th>esim.cc</th><th>BNESIM</th><th>RedteaGO</th><th>Superalink</th></tr></thead>
         <tbody>
-          <tr><th>最低门槛</th><td>3GB/30天(香港IP)，约¥4</td><td>1GB/30天，9折后约¥10</td><td>限期1GB/30天，8折后约¥16</td><td>500MB/7天，约¥7</td><td class="cell-good">1GB/天×1天，8折后¥12</td></tr>
-          <tr><th>套餐结构</th><td>17档流量+期限组合，同档常分香港/新加坡IP两个价位</td><td>日票2GB/天 + 1–100GB定额</td><td>30天限期 + 永不过期两类</td><td>按天无限流量(2档) + 定额套餐(HK+SG IP / SG IP两种出口)</td><td>1/2/5GB三档日流量，1–30天任意组合，共18档</td></tr>
-          <tr><th>短期大流量</th><td>20GB/30天(香港IP)，约¥41起</td><td>7天共14GB高速，9折后约¥86</td><td>50GB/30天，8折后约¥124</td><td>10GB/60天(HK+SG IP)，约¥42起</td><td>5GB/天×10天(50GB)，8折后¥199.20</td></tr>
-          <tr><th>长期/防失联</th><td>50GB/180天最长档，约¥133起</td><td class="cell-good">100GB/365天，9折后约¥305</td><td class="cell-good">50GB永不过期，8折后约¥156</td><td class="cell-good">100GB/365天(HK+SG IP)，约¥359起</td><td>最长30天，不适合长期保底</td></tr>
-          <tr><th>超量规则</th><td>定额按总量扣除，用完为止，不支持超量</td><td>日票每天2GB后降至128kbps</td><td>定额按总量扣除，另有不限量档</td><td>定额按总量扣除；另有按天无限流量档可选</td><td>每日额度用完后降速</td></tr>
-          <tr><th>激活/有效期</th><td>有效期7天–180天不等，按下单档位固定</td><td>购买后90天内激活，最长365天</td><td>可选30天或永不过期</td><td>有效期自首次连接开始计时，部分套餐安装即激活</td><td>购买后180天内激活</td></tr>
-          <tr><th>网络与热点</th><td>支持热点分享，套餐期内附赠Stellar VPN</td><td class="cell-good">中国移动4/5G，支持热点</td><td>官方页面未标明热点限制</td><td>官网未标明具体网络代际信息</td><td>CMCC 3/4/5G，支持热点共享</td></tr>
-          <tr><th>购买限制</th><td class="cell-good">支持外币卡及paypal支付</td><td class="cell-good">官网未见大陆居民限制</td><td class="cell-good">官网未见大陆居民限制</td><td class="cell-good">不支持大陆支付方式</td><td>官网提示不支持大陆本地支付方式，套餐在大陆仍可用</td></tr>
+          <tr><th>最低门槛</th><td>CN29：15GB/30天，¥29</td><td>3GB/30天(香港IP)，约¥4</td><td>1GB/30天，9折后约¥10</td><td>限期1GB/30天，8折后约¥16</td><td>500MB/7天，约¥7</td><td class="cell-good">1GB/天×1天，8折后¥12</td></tr>
+          <tr><th>套餐结构</th><td>仅两档：15GB/30天、最高95GB</td><td>17档流量+期限组合，同档常分香港/新加坡IP两个价位</td><td>日票2GB/天 + 1–100GB定额</td><td>30天限期 + 永不过期两类</td><td>按天无限流量(2档) + 定额套餐(HK+SG IP / SG IP两种出口)</td><td>1/2/5GB三档日流量，1–30天任意组合，共18档</td></tr>
+          <tr><th>短期大流量</th><td class="cell-good">CN136：最高95GB，¥136</td><td>20GB/30天(香港IP)，约¥41起</td><td>7天共14GB高速，9折后约¥86</td><td>50GB/30天，8折后约¥124</td><td>10GB/60天(HK+SG IP)，约¥42起</td><td>5GB/天×10天(50GB)，8折后¥199.20</td></tr>
+          <tr><th>长期/防失联</th><td>最长30天(CN29)，不适合长期保底</td><td>50GB/180天最长档，约¥133起</td><td class="cell-good">100GB/365天，9折后约¥305</td><td class="cell-good">50GB永不过期，8折后约¥156</td><td class="cell-good">100GB/365天(HK+SG IP)，约¥359起</td><td>最长30天，不适合长期保底</td></tr>
+          <tr><th>超量规则</th><td>用完即止，不支持续费或加购，需重新购卡</td><td>定额按总量扣除，用完为止，不支持超量</td><td>日票每天2GB后降至128kbps</td><td>定额按总量扣除，另有不限量档</td><td>定额按总量扣除；另有按天无限流量档可选</td><td>每日额度用完后降速</td></tr>
+          <tr><th>激活/有效期</th><td>扫码即写卡，无需在新加坡本地激活；到期未用完清零</td><td>有效期7天–180天不等，按下单档位固定</td><td>购买后90天内激活，最长365天</td><td>可选30天或永不过期</td><td>有效期自首次连接开始计时，部分套餐安装即激活</td><td>购买后180天内激活</td></tr>
+          <tr><th>网络与热点</th><td>新加坡运营商漫游线路，支持热点（实测）</td><td>支持热点分享，套餐期内附赠Stellar VPN</td><td class="cell-good">中国移动4/5G，支持热点</td><td>官方页面未标明热点限制</td><td>官网未标明具体网络代际信息</td><td>CMCC 3/4/5G，支持热点共享</td></tr>
+          <tr><th>购买限制</th><td class="cell-good">支持支付宝/微信；但需外国护照完成KYC实名</td><td class="cell-good">支持外币卡及paypal支付</td><td class="cell-good">官网未见大陆居民限制</td><td class="cell-good">官网未见大陆居民限制</td><td class="cell-good">不支持大陆支付方式</td><td>官网提示不支持大陆本地支付方式，套餐在大陆仍可用</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="disclaimer">💡按自己的使用需求选择。⚠️ Superalink 2026年8月起大幅涨价，长期大流量场景建议优先比较esim.cc或Stellar。数据核对于2026年8月，人民币按约¥7.8/€、¥7.2/$估算换算，仅供参考，具体以各官网实时页面为准。</p>
+    <p class="disclaimer">💡按自己的使用需求选择。💰 只有支付宝/微信、没有外币卡的，看新加坡漫游或esim.cc。⚠️ Superalink 2026年8月起大幅涨价，长期大流量场景建议优先比较esim.cc或Stellar。数据核对于2026年8月，人民币按约¥7.8/€、¥7.2/$估算换算，仅供参考，具体以各官网实时页面为准。</p>
   </div>
 </div>
 
