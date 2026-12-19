@@ -26,3 +26,17 @@ window.GA_MEASUREMENT_ID = 'G-7FKDBXN9C9';
   gtag('js', new Date());
   gtag('config', window.GA_MEASUREMENT_ID);
 })();
+
+/* 页脚可见浏览量：自有 Cloudflare Worker + KV 计数（/api/views） */
+(function () {
+  fetch('/api/views?p=' + encodeURIComponent(location.pathname))
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var el = document.querySelector('.footer-bottom');
+      if (!el) return;
+      var s = document.createElement('span');
+      s.textContent = '总浏览量 ' + d.total.toLocaleString() + ' · 本页 ' + d.page.toLocaleString();
+      el.appendChild(s);
+    })
+    .catch(function () {});
+})();
